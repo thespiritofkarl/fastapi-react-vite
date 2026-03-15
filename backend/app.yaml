@@ -1,0 +1,7 @@
+runtime: python311
+service: default
+
+entrypoint: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+
+env_variables:
+  # Add environment variables here (e.g. GOOGLE_APPLICATION_CREDENTIALS)
