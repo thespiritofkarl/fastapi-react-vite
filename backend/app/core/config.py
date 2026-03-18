@@ -9,6 +9,9 @@ class Settings(BaseSettings):
     BIGQUERY_DATASET_ID: str = "your_dataset_id"
     # Credentials path is usually set via environment variable GOOGLE_APPLICATION_CREDENTIALS
 
+    # Google Cloud Storage Settings
+    GCS_BUCKET_NAME: str = "your-bucket-name"
+
     class Config:
         env_file = ".env"
 

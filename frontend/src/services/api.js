@@ -31,4 +31,11 @@ export const StudyAPI = {
   delete: (id) => api.delete(`/studies/${id}`),
 };
 
+export const FileAPI = {
+  upload: (formData) => api.post('/files/upload', formData, {
+    headers: { 'Content-Type': 'multipart/form-data' }
+  }),
+  getDownloadUrl: (filename) => api.get(`/files/download/${encodeURIComponent(filename)}`),
+};
+
 export default api;

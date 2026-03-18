@@ -10,6 +10,7 @@ const Navbar = () => {
           <Link to="/users" className="hover:text-gray-300">Users</Link>
           <Link to="/sites" className="hover:text-gray-300">Sites</Link>
           <Link to="/studies" className="hover:text-gray-300">Studies</Link>
+          <Link to="/files" className="hover:text-gray-300">Files</Link>
         </div>
       </div>
     </nav>

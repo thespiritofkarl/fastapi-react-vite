@@ -12,6 +12,7 @@ const Home = () => {
          <a href="/users" className="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded">Manage Users</a>
          <a href="/sites" className="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded">Manage Sites</a>
          <a href="/studies" className="bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded">Manage Studies</a>
+         <a href="/files" className="bg-indigo-500 hover:bg-indigo-600 text-white px-4 py-2 rounded">Manage Files</a>
       </div>
     </div>
   );
